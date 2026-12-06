@@ -31,6 +31,7 @@ For full architectural rationale, indexing strategy, and SQLite design trade-off
 * `queries.sql` — Analytical and operational SQL statements (`SELECT`, `INSERT`, `UPDATE`, `DELETE`) for market data and portfolio workflows.
 * `DESIGN.md` — System scope, functional requirements, schema representation, indexing choices, and design limitations.
 * `project.db` — SQLite database file.
+* `test_database.py` — Automated SQLite test suite (`pytest` / `unittest`) covering schema objects, indexes, constraints, position/cost-basis/MTM logic, and window returns.
 * `README.md` — Project overview, setup instructions, structure, and provenance.
 
 ---
