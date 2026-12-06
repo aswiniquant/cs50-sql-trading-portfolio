@@ -45,6 +45,7 @@ sqlite3 portfolio.db < queries.sql
 
 Or inspect the existing database directly:
 sqlite3 project.db ".schema"
+```
 
 ---
 
