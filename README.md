@@ -49,5 +49,6 @@ sqlite3 project.db ".schema"
 
 ---
 
-## Background ##Background & Provenance Provenance
+## Background ##Background & Provenance 
+
 Originally developed as my final project for Harvard's CS50's Introduction to Programming with SQL (CS50 SQL), with the linked walkthrough video recorded for that submission. This repository organizes the schema, queries, design documentation, and database artifacts cleanly as my own original work, with technical documentation refined for portfolio presentation.
