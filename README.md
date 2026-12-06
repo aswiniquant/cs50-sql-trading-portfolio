@@ -43,13 +43,13 @@ Initialize a database from `schema.sql` and run sample/operational queries from 
 ```bash
 sqlite3 portfolio.db < schema.sql
 sqlite3 portfolio.db < queries.sql
-
+https://docs.github.com/github/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax
 Or inspect the existing database directly:
 sqlite3 project.db ".schema"
 ```
 
 ---
 
-## Background ##Background & Provenance 
+## Background & Provenance 
 
 Originally developed as my final project for Harvard's CS50's Introduction to Programming with SQL (CS50 SQL), with the linked walkthrough video recorded for that submission. This repository organizes the schema, queries, design documentation, and database artifacts cleanly as my own original work, with technical documentation refined for portfolio presentation.
