@@ -43,8 +43,10 @@ Initialize a database from `schema.sql` and run sample/operational queries from 
 ```bash
 sqlite3 portfolio.db < schema.sql
 sqlite3 portfolio.db < queries.sql
-https://docs.github.com/github/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax
+```
+
 Or inspect the existing database directly:
+```bash
 sqlite3 project.db ".schema"
 ```
 
